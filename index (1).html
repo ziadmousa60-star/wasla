@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 120 120%27%3E%3Crect width=%27120%27 height=%27120%27 rx=%2730%27 fill=%27%2309101b%27/%3E%3Cpath d=%27M34 82Q60 22 86 82%27 fill=%27none%27 stroke=%27%231fe0c3%27 stroke-width=%278%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>وصلة للطلاب</title>
+<meta name="description" content="وصلة: بنوصلك للي تحتاجه. بيع واشتري أدوات دراسية وإلكترونيات بين الطلاب.">
+<meta name="theme-color" content="#0f766e">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f5f7;--sf:#fff;--ink:#14181f;--mut:#5f6b7a;--ln:#e3e7ed;--ac:#0f766e;--ac-i:#fff;--gd:#14b8a6;--az:#2563eb;--grad:linear-gradient(120deg,#14b8a6,#2563eb);--bad:#c62828;--sh:0 6px 24px #14181f14;--soft:#eef2f6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0f15;--sf:#131a24;--ink:#e8edf4;--mut:#8b98aa;--ln:#222d3c;--ac:#2dd4bf;--ac-i:#06201c;--sh:0 6px 24px #0009;--soft:#1a2331;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b0f15;--sf:#131a24;--ink:#e8edf4;--mut:#8b98aa;--ln:#222d3c;--ac:#2dd4bf;--ac-i:#06201c;--sh:0 6px 24px #0009;--soft:#1a2331;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cairo","Inter","Segoe UI",Tahoma,sans-serif;line-height:1.6;padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+button{font-family:inherit;cursor:pointer}
+.w{max-width:1240px;margin:0 auto;padding:0 16px}
+header{background:var(--sf);border-bottom:1px solid var(--ln);position:sticky;top:0;z-index:5;padding-top:env(safe-area-inset-top,0px)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:10px}
+.logo{display:flex;align-items:center;gap:10px;border:0;background:none;color:var(--ink);font-weight:800;font-size:1.3rem;padding:0}
+.logo svg{width:38px;height:38px}.logo small{font-weight:400;font-size:.68rem;color:var(--mut);display:block;line-height:1;margin-top:2px}
+.nav{display:flex;align-items:center;gap:8px}
+.b{background:var(--ac);color:var(--ac-i);border:0;border-radius:10px;padding:10px 20px;font-weight:700;font-size:.92rem}
+.b.o{background:transparent;color:var(--ink);border:1px solid var(--ln)}.b.g{background:var(--ac);color:var(--ac-i)}.b.sm{padding:6px 14px;font-size:.84rem}.b:disabled{opacity:.5}
+:is(.b,input,select,textarea,.card,.cat,.chip,.bn button,.sl,.seg label):focus-visible,.opt:focus-within{outline:3px solid var(--gd);outline-offset:2px}
+h1{font-size:clamp(1.4rem,4vw,2rem);line-height:1.35;margin:0 0 8px;font-weight:800}h2{font-size:1.25rem;margin:0 0 6px;font-weight:800}h3{margin:0;font-size:1rem}
+.hint,.mu{color:var(--mut);font-size:.84rem}.err{color:var(--bad);font-size:.85rem;min-height:1.2em}
+.panel{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:26px;max-width:540px;margin:26px auto}.panel.wide{max-width:880px}
+.f{display:grid;gap:13px;margin-top:14px}.f label,.lb{display:grid;gap:5px;font-weight:600;font-size:.86rem}
+input,select,textarea{font-family:inherit;font-size:.94rem;padding:10px 12px;border:1px solid var(--ln);border-radius:10px;background:var(--sf);color:var(--ink);width:100%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--soft);border-radius:10px;padding:4px;gap:4px}.tabs button{border:0;background:none;color:var(--mut);padding:9px;border-radius:8px;font-weight:700}.tabs .on{background:var(--sf);color:var(--ink);box-shadow:0 1px 4px #0002}
+/* market */
+.top{padding:16px 0 0}
+.sr{display:grid;grid-template-columns:1fr auto;gap:10px}.sr input{padding:13px 16px;border-radius:12px;font-size:1rem}
+.fbtn{display:none}
+.cats{display:flex;flex-wrap:wrap;gap:10px;padding:14px 2px 10px}
+.cat{flex:none;min-width:92px;border:1px solid var(--ln);background:var(--sf);color:var(--ink);display:grid;justify-items:center;gap:2px;font-size:.78rem;font-weight:700;padding:10px 8px;text-align:center;line-height:1.3;border-radius:14px}
+.cat .ci{font-size:1.55rem}.cat[aria-pressed="true"]{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 10%,var(--sf));color:var(--ac)}
+.lay{display:grid;grid-template-columns:270px 1fr;gap:22px;align-items:start;padding-bottom:24px}
+.sd{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:6px 18px 18px;position:sticky;top:80px;max-height:calc(100vh - 96px);overflow-y:auto}
+.sd .sh{display:none}
+.sg{padding:14px 0;border-bottom:1px solid var(--ln)}.sg:last-of-type{border-bottom:0}.sg>h3{font-size:.8rem;color:var(--mut);margin-bottom:8px;letter-spacing:.02em}
+.sl{display:flex;justify-content:space-between;align-items:center;width:100%;border:0;background:none;color:var(--ink);padding:7px 10px;border-radius:8px;font-size:.9rem;text-align:start;gap:8px}.sl:hover{background:var(--soft)}.sl.on{background:color-mix(in srgb,var(--ac) 12%,var(--sf));color:var(--ac);font-weight:700}.sl small{color:var(--mut);font-weight:400}
+.sl.back{color:var(--mut);font-size:.82rem;padding-inline-start:0}
+.pp{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pp input{padding:8px 10px}
+.ck{display:flex;gap:8px;align-items:center;padding:4px 0;font-size:.9rem}.ck input{width:auto;accent-color:var(--ac)}
+.mh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}.mh select{width:auto}
+.act{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.chip{border:1px solid var(--ln);background:var(--sf);color:var(--ink);border-radius:99px;padding:3px 12px;font-size:.8rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;text-align:start;color:var(--ink);padding:0;transition:.15s}.card:hover{border-color:var(--ac);box-shadow:var(--sh)}
+.ph{aspect-ratio:4/3;display:grid;place-items:center;font-size:3rem;background:var(--soft);overflow:hidden;position:relative}.ph img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;top:8px;inset-inline-start:8px;font-size:.7rem;font-weight:700;background:var(--ink);color:var(--bg);border-radius:6px;padding:1px 8px}
+.cb{padding:10px 13px 13px;display:grid;gap:3px}.pr{font-weight:800;font-size:1.1rem}.cb b{font-size:.9rem;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.9em}.cb .cp{font-size:.74rem;color:var(--ac);font-weight:700}
+.empty{text-align:center;padding:48px 10px;background:var(--sf);border:1px dashed var(--ln);border-radius:16px}.empty .ic{font-size:2.4rem}
+.opt{border:1.5px solid var(--ln);border-radius:12px;padding:11px 14px;display:flex;gap:10px;align-items:flex-start;cursor:pointer;background:var(--sf)}
+.opt:has(input:checked){border-color:var(--ac);background:color-mix(in srgb,var(--ac) 8%,var(--sf))}.opt input{margin-top:6px;accent-color:var(--ac);width:auto}.f label.opt,.f label.ck{display:flex}.opt b{display:block}.opt small{color:var(--mut)}
+.packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.eq{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:14px 0}.eq div{border:1px solid var(--ln);border-radius:12px;padding:14px;background:var(--soft)}.eq b{font-size:1.4rem;display:block}
+.tag{font-size:.74rem;font-weight:700;border-radius:6px;padding:2px 10px;background:var(--soft);width:fit-content}
+/* sell form */
+.sec{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:20px;margin-bottom:14px}.sec>h3{display:flex;align-items:center;gap:10px;margin-bottom:12px}.sec>h3 i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--ac);color:var(--ac-i);display:grid;place-items:center;font-size:.8rem}
+.ups{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.up{aspect-ratio:1/1;border:2px dashed var(--ln);border-radius:12px;display:grid;place-items:center;overflow:hidden;position:relative;color:var(--mut);font-size:.8rem;text-align:center;background:var(--soft);cursor:pointer}.up img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.up input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.seg{display:flex;gap:8px;flex-wrap:wrap}.seg label{border:1.5px solid var(--ln);border-radius:99px;padding:6px 16px;font-size:.88rem;font-weight:600;cursor:pointer;display:block}.seg input{position:absolute;opacity:0;width:0}.seg label:has(input:checked){border-color:var(--ac);background:color-mix(in srgb,var(--ac) 10%,var(--sf));color:var(--ac)}
+.sw{max-width:760px;margin:20px auto}
+.bn{position:fixed;bottom:calc(10px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);width:min(440px,calc(100% - 20px));background:var(--sf);border:1px solid var(--ln);border-radius:22px;box-shadow:var(--sh);display:grid;grid-template-columns:repeat(5,1fr);align-items:center;padding:5px;z-index:8}
+.bn button{border:0;background:none;color:var(--mut);display:grid;justify-items:center;gap:0;font-size:.68rem;font-weight:700;padding:5px 0;line-height:1.3}.bn button span{font-size:1.25rem}.bn .on{color:var(--ac)}
+.bn .plus{width:54px;height:54px;border-radius:50%;background:var(--grad);color:#fff;font-size:2rem;font-weight:400;display:grid;place-items:center;margin:-24px auto 0;box-shadow:0 8px 20px #2563eb55;border:4px solid var(--bg);padding:0;line-height:1}
+footer{padding:16px 0;color:var(--mut);font-size:.8rem;text-align:center}
+dialog{max-height:92vh;border:0;border-radius:18px;padding:0;max-width:520px;width:calc(100% - 28px);background:var(--sf);color:var(--ink)}dialog::backdrop{background:#000a}
+.dg{padding:20px;display:grid;gap:12px;max-height:92vh;overflow-y:auto}.msgs{display:grid;gap:8px;max-height:46vh;overflow-y:auto}.m{padding:9px 13px;border-radius:12px;max-width:88%;font-size:.92rem}.m.u{background:var(--ac);color:var(--ac-i);justify-self:start}.m.a{background:var(--soft);justify-self:end}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:8px}.facts div{background:var(--soft);border-radius:10px;padding:8px 12px;font-size:.84rem}.facts span{display:block;color:var(--mut);font-size:.72rem}
+#t{position:fixed;inset-inline:0;bottom:calc(98px + env(safe-area-inset-bottom,0px));margin:auto;width:fit-content;max-width:90%;background:var(--ink);color:var(--bg);padding:10px 20px;border-radius:99px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}#t.on{opacity:1}
+.dk{display:none}body.nn{padding-bottom:28px}
+.acts{display:flex;gap:8px;position:sticky;bottom:-20px;background:var(--sf);padding:12px 0 2px;border-top:1px solid var(--ln)}.acts .b{flex:1}
+dialog .ph{aspect-ratio:auto;width:100%;height:180px;flex:none;min-height:180px;border-radius:12px}.dg>*{min-width:0}
+@media (min-width:901px){.dk{display:inline-block}.bn{display:none}body{padding-bottom:28px}}
+@media (max-width:900px){.cats{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;-webkit-mask-image:linear-gradient(to left,#000 88%,transparent);mask-image:linear-gradient(to left,#000 88%,transparent);padding-inline-end:30px}}
+@media (max-width:900px){.lay{grid-template-columns:1fr}.fbtn{display:inline-block}.sd{position:fixed;inset:0;z-index:30;border-radius:0;max-height:none;top:0;display:none;padding:0 18px 90px}.sd.open{display:block}.sd .sh{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:var(--sf);padding:14px 0;border-bottom:1px solid var(--ln);z-index:1}}
+@media (max-width:600px){.two{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.logo small{display:none}.nav .b{padding:6px 11px;font-size:.8rem}.facts{grid-template-columns:1fr}}
+</style>
+<script id="cfg">
+/* === Fill these after creating your Supabase project (see README) === */
+window.WASLA_CONFIG={url:"",key:"",vodafone:"01XXXXXXXXX",instapay:"yourname@instapay"};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+</head>
+<body>
+<header><div class="w bar"><button class="logo" id="home" type="button"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1fe0c3"/><stop offset="1" stop-color="#316aff"/></linearGradient></defs><rect width="120" height="120" rx="30" fill="#09101b"/><path d="M34 82Q60 22 86 82" fill="none" stroke="url(#lg1)" stroke-width="8" stroke-linecap="round"/><circle cx="34" cy="82" r="8" fill="#09101b" stroke="#1fe0c3" stroke-width="6"/><circle cx="86" cy="82" r="8" fill="#09101b" stroke="#316aff" stroke-width="6"/><circle cx="60" cy="42" r="5" fill="#fff"/></svg><span id="bt"></span></button><div class="nav"><span id="nv"></span><button class="b sm o" id="lg" type="button"></button></div></div></header>
+<main class="w" id="v"></main>
+<footer><div class="w" id="ft"></div></footer>
+<nav class="bn" id="bn" aria-label="main"></nav>
+<dialog id="dlg"></dialog><dialog id="chat"></dialog><div id="t" role="status"></div>
+<script>
+/* ---------- i18n ---------- */
+var D={
+brand:["وصلة","Wasla"],sub:["بنوصلك للي تحتاجه","We connect you to what you need"],title:["وصلة – بيع واشتري أدوات دراسية وإلكترونيات","Wasla – Buy & sell school supplies & electronics"],
+foot:["وصلة – واجهة تجريبية. الإعلانات والمدفوعات بيانات تجريبية فقط.","Wasla – interface prototype. Listings and payments are sample data only."],
+login:["تسجيل الدخول","Sign in"],logout:["خروج","Sign out"],hi:["أهلاً ","Hi "],there:["بيك","there"],
+home:["الرئيسية","Home"],search:["بحث","Search"],sell:["بيع","Sell"],ask:["المساعد","Assistant"],acc:["حسابي","Account"],
+stripH:["عندك حاجة مش بتستخدمها؟","Got something you don’t use?"],stripP:["كتب، مذكرات، أردوينو، شنط… بيعها لحد محتاجها في دقيقة.","Books, notes, Arduino kits, bags… sell them to someone who needs them in a minute."],sellNow:["انشر إعلان","Post a listing"],
+ph:["دوّر على كتاب، أردوينو، آلة حاسبة…","Search books, Arduino, calculators…"],allLoc:["كل المحافظات","All governorates"],all:["الكل","All"],
+anyS:["كل البايعين","All sellers"],indiv:["أفراد","Individuals"],libs:["مكتبات ومحلات","Libraries & shops"],
+s1:["الأحدث","Newest"],s2:["الأرخص","Lowest price"],s3:["الأغلى","Highest price"],
+cnt:[" إعلان"," listings"],none:["مفيش إعلان بيطابق بحثك. جرّب كلمة تانية أو اسأل المساعد.","No listing matches. Try another word or ask the assistant."],
+loadErr:["تعذّر تحميل الإعلانات. سجّل دخول أو جرّب تاني.","Couldn’t load listings. Sign in or try again."],loading:["جاري التحميل…","Loading…"],
+lib:["مكتبة / محل","Library / shop"],ind:["فرد","Individual"],
+cur:[" ج.م"," EGP"],free:["مجاني","Free"],
+pickup:["استلام من البايع","Self pickup"],pickupD:["قابل البايع في مكان عام. مجاني.","Meet the seller in a public place. Free."],
+local:["توصيل داخل المحافظة","Delivery in my governorate"],localD:["شحن بالمندوب، يوم لـ يومين","Courier, 1–2 days"],
+inter:["شحن بين المحافظات","Shipping between governorates"],interD:["شحن بالمندوب، من 3 لـ 5 أيام","Courier, 3–5 days"],
+howGet:["عايز تستلمها إزاي؟","How do you want to get it?"],total:["الإجمالي","Total"],sendReq:["ابعت طلب الشراء","Send buy request"],close:["إغلاق","Close"],
+reqSent:["اتبعت الطلب للبايع","Request sent to the seller"],needLogin:["سجّل دخول الأول عشان تبعت الطلب.","Sign in first to send a request."],
+/* auth */
+tIn:["دخول","Sign in"],tUp:["حساب جديد","Create account"],
+upH:["أنشئ حسابك","Create your account"],upP:["أي حد يقدر يسجل: طالب في أي مرحلة، ولي أمر، أو صاحب مكتبة. إيميل عادي كفاية.","Anyone can join: students at any level, parents, or shop owners. Any email works."],
+inH:["أهلاً بعودتك","Welcome back"],
+name:["الاسم بالكامل","Full name"],phone:["رقم الموبايل","Phone number"],email:["البريد الإلكتروني","Email"],pass:["كلمة السر","Password"],gov:["المحافظة","Governorate"],
+isLib:["أنا صاحب مكتبة أو محل","I own a library or shop"],libName:["اسم المكتبة / المحل","Library / shop name"],idPhoto:["صورة بطاقة صاحب المحل","Photo of the owner’s ID"],idHint:["للتحقق فقط ومش بتظهر لأي حد. بنراجعها قبل ظهور إعلاناتك.","Used for verification only, never shown. We review it before your listings go live."],
+mkAcc:["إنشاء الحساب","Create account"],submitRev:["ابعت للمراجعة","Submit for review"],back:["رجوع","Back"],
+fillAll:["املا كل الخانات. وكلمة السر 6 حروف على الأقل.","Fill all fields. Password needs 6+ characters."],badEmail:["اكتب إيميل صحيح.","Enter a valid email."],needId:["ارفع صورة بطاقة صاحب المحل.","Upload a photo of the owner’s ID."],
+pendH:["بنراجع بطاقتك","We’re reviewing your ID"],pendP:["فريقنا بيراجع كل أصحاب المكتبات، وغالباً في خلال 24 ساعة. تقدر تتصفح وتشتري في الوقت ده عادي.","Our team reviews every shop owner, usually within 24 hours. You can keep browsing and buying meanwhile."],
+demoOk:["تجربة: اعتبرني موافَق عليّ","Demo: approve me"],refresh:["حدّث الحالة","Refresh status"],verified:["تم توثيق المكتبة","Library verified"],stillRev:["لسه تحت المراجعة","Still under review"],browse:["تصفّح الإعلانات","Browse listings"],
+confH:["أكّد إيميلك","Confirm your email"],confP:["بعتنا رسالة تأكيد على ","We sent a confirmation message to "],confP2:[". افتحها وبعدين سجّل دخول.",". Open it, then sign in."],
+/* credits */
+crH:["اشحن رصيد إعلانات","Add listing credits"],crP:["الإعلان الواحد بـ 20 ج.م. التصفح والشراء مجانيين.","One listing costs 20 EGP. Browsing and buying are free."],
+l1:["إعلان واحد","1 listing"],l2:["إعلانين","2 listings"],l4:["4 إعلانات","4 listings"],pack:["اختار باقة","Choose a pack"],ls:[" إعلان"," listings"],
+payM:["طريقة الدفع","Payment method"],voda:["فودافون كاش","Vodafone Cash"],insta:["إنستاباي","InstaPay"],card:["كارت بنكي","Bank card"],pay:["ادفع ","Pay "],
+refNo:["رقم عملية التحويل","Transfer reference number"],refMsg1:["حوّل ","Transfer "],refMsg2:[" على "," via "],refMsg3:[". وبعدين اكتب رقم العملية. بنضيف الرصيد بعد المراجعة.",". Then enter the reference number. Credits are added after review."],
+refNeed:["اكتب رقم عملية التحويل","Enter the transfer reference number"],added:["تم شحن الرصيد","Credits added"],topSent:["اتبعت طلب الشحن للمراجعة","Top-up request sent for review"],
+/* sell */
+sellH:["انشر إعلان","Post a listing"],sellP:["الإعلان ده هيخصم إعلان واحد من رصيدك. متبقي عندك ","This listing uses 1 credit. You have "],
+photos:["صور حقيقية (لحد 3)","Real photos (up to 3)"],photosH:["الإعلانات اللي فيها صور حقيقية بتتباع أسرع.","Listings with real photos sell faster."],picked:["الصورة المختارة","Selected photo"],
+ttl:["العنوان","Title"],price:["السعر (ج.م)","Price (EGP)"],cond:["الحالة","Condition"],cat:["القسم","Category"],desc:["الوصف","Description"],
+dOpts:["طرق الاستلام اللي بتوفرها","Delivery options you offer"],buyerPays:["المشتري بيدفع ","Buyer pays "],pubBtn:["انشر الإعلان","Publish listing"],oneDel:["اختار طريقة استلام واحدة على الأقل.","Choose at least one delivery option."],pubd:["تم نشر الإعلان","Listing published"],
+/* account */
+accLoad:["تعذّر تحميل البيانات.","Couldn’t load your data."],creditsLeft:["إعلان متبقي","listings left"],addCr:["اشحن رصيد","Add credits"],lastTop:["آخر طلبات الشحن","Latest top-ups"],
+myL:["إعلاناتي","My listings"],del:["حذف","Delete"],noPost:["لسه منشرتش حاجة.","You haven’t posted anything yet."],recv:["طلبات وصلتلي","Requests I received"],yes:["قبول","Accept"],no:["رفض","Decline"],noReq:["مفيش طلبات.","No requests."],myR:["طلباتي","My requests"],
+pending:["قيد الانتظار","Pending"],accepted:["اتقبل","Accepted"],declined:["اترفض","Declined"],approved:["تمت الموافقة","Approved"],deleted:["تم الحذف","Deleted"],updated:["تم التحديث","Updated"],
+/* assistant */
+aH:["مساعد وصلة","Wasla assistant"],aP:["قولي محتاج إيه، وأنا أدوّر في الإعلانات وأقولك السعر التقريبي جديد.","Tell me what you need. I’ll check the listings and give you the approximate new price."],aPh:["مثلاً: فيه أردوينو؟","e.g. Any Arduino?"],aSend:["إرسال","Send"],aHi:["أهلاً! محتاج إيه؟ مثلاً: «عايز آلة حاسبة».","Hi! What do you need? e.g. “I need a calculator.”"],
+aNo:["مش لاقي إعلان مناسب دلوقتي. جرّب كلمة تانية أو ارجع بعدين.","I couldn’t find a matching listing. Try another word or check back later."],aFound:["لقيت: ","Found: "],aNew:[". وسعر ‎",". New "],aNew2:[" جديدة في السوق تقريباً "," cost about "],aNew3:[" ج.م (تقدير عام وممكن يختلف)، فالمستعمل بيوفر لك الفرق."," EGP (rough estimate), so used saves you the difference."],
+/* errors */
+eDup:["الإيميل ده متسجل قبل كده.","This email is already registered."],eBad:["الإيميل أو كلمة السر غلط.","Wrong email or password."],eConf:["أكّد إيميلك الأول من الرسالة اللي وصلتلك.","Confirm your email first."],eRev:["حسابك لسه تحت المراجعة.","Your account is still under review."],eCr:["رصيدك خلص. اشحن رصيد الأول.","You’re out of credits. Add credits first."],eReq:["بعتّ طلب قبل كده للإعلان ده.","You already requested this listing."],eOwn:["ده إعلانك انت.","This is your own listing."],eGen:["حصلت مشكلة. جرّب تاني بعد شوية.","Something went wrong. Try again in a moment."]
+};
+function T(k){var d=D[k];return d?d[S.lang==="en"?1:0]:k}
+function X(v){return Array.isArray(v)?v[S.lang==="en"?1:0]:v}
+function XA(v){return Array.isArray(v)?v.join(" "):String(v||"")}
+Object.assign(D,{
+cats:["الأقسام","Categories"],allCats:["كل الأقسام","All categories"],backCats:["← كل الأقسام","← All categories"],otherSub:["غير ذلك","Other"],
+filt:["تصفية","Filters"],apply:["عرض النتائج","Show results"],reset:["مسح الفلاتر","Reset filters"],priceF:["السعر (ج.م)","Price (EGP)"],from:["من","From"],to:["إلى","To"],
+condF:["الحالة","Condition"],sellerF:["نوع البائع","Seller type"],locF:["المكان","Location"],
+sec1:["الصور","Photos"],sec2:["القسم","Category"],sec3:["تفاصيل الإعلان","Listing details"],sec4:["السعر والحالة","Price & condition"],sec5:["طرق الاستلام","Delivery"],
+mainC:["القسم الرئيسي","Main category"],subC:["القسم الفرعي","Subcategory"],specify:["حدّد النوع (اكتبه بنفسك)","Specify the type (write it yourself)"],specifyPh:["مثال: ميزان حرارة، ملازم محاسبة…","e.g. thermometer, accounting notes…"],needSpec:["اكتب نوع الحاجة اللي بتعرضها.","Please specify what you’re listing."],
+addPh:["أضف صورة","Add photo"],ttlPh:["مثال: كتاب فيزياء تالتة ثانوي – حالة ممتازة","e.g. Physics 12th grade book – excellent"],
+seller:["البائع","Seller"],place:["المكان","Location"],condL:["الحالة","Condition"],
+sortL:["ترتيب","Sort"],clearAll:["مسح الكل","Clear all"]});
+var CATS=[
+["books","📚","كتب ومذكرات","Books & notes",[["school","مناهج مدرسية","School curriculum"],["notes","مذكرات وملازم","Notes & handouts"],["univ","كتب جامعية","University books"],["ext","كتب خارجية وروايات","Reading & novels"],["lang","لغات وكورسات","Languages & courses"]]],
+["stat","✏️","أدوات مدرسية","School supplies",[["nb","كشاكيل وأوراق","Notebooks & paper"],["pen","أقلام وألوان","Pens & colors"],["geo","أدوات هندسية","Geometry sets"],["art","أدوات فنية","Art supplies"]]],
+["dev","🧮","أجهزة وحاسبات","Devices & calculators",[["calc","آلات حاسبة علمية","Scientific calculators"],["lap","لابتوب وتابلت","Laptops & tablets"],["acc","سماعات وملحقات","Headphones & accessories"]]],
+["elec","🔌","إلكترونيات ومشاريع","Electronics & projects",[["ard","لوحات أردوينو","Arduino boards"],["esp","ESP وراسبري باي","ESP & Raspberry Pi"],["sens","حساسات ومكونات","Sensors & parts"],["kit","كيتات كاملة","Full kits"],["tool","لحام وأدوات قياس","Soldering & measuring"]]],
+["lab","🥼","معمل وطب","Lab & medical",[["coat","معاطف ومريلة","Coats & scrubs"],["dis","أدوات تشريح وكشف","Dissection & exam tools"],["mod","نماذج ومجسمات","Models"]]],
+["eng","📐","رسم وهندسة","Drawing & engineering",[["board","لوحات ومساطر","Boards & rulers"],["draw","أدوات رسم","Drawing tools"],["mat","خامات ومجسمات","Materials & models"]]],
+["bag","🎒","شنط وزي مدرسي","Bags & uniforms",[["back","شنط ظهر","Backpacks"],["lapb","شنط لابتوب","Laptop bags"],["uni","زي مدرسي","School uniform"]]],
+["other","🛍️","أخرى","Other",[]]];
+var CI={},CL={},CM={};CATS.forEach(function(c){CI[c[0]]=c[1];CL[c[0]]=[c[2],c[3]];CM[c[0]]=c});
+function cl(k){return X(CL[k]||[k,k])}
+function sl(c,s){var m=CM[c];if(!m||!s)return"";if(s==="other")return X(D.otherSub);var r=m[4].filter(function(x){return x[0]===s})[0];return r?X([r[1],r[2]]):s}
+function catPath(i){if(i.c==="other")return i.o||cl("other");var p=cl(i.c);if(i.s)p+=" › "+(i.s==="other"?(i.o||X(D.otherSub)):sl(i.c,i.s));return p}
+var NEWP={books:"300–700",stat:"50–200",dev:"450–700",elec:"250–900",lab:"60–250",eng:"100–300",bag:"350–800"};
+var LOC=[["بورسعيد","Port Said"],["القاهرة","Cairo"],["الجيزة","Giza"],["الإسكندرية","Alexandria"],["الدقهلية","Dakahlia"],["الشرقية","Sharqia"],["القليوبية","Qalyubia"],["الغربية","Gharbia"],["الإسماعيلية","Ismailia"],["السويس","Suez"],["دمياط","Damietta"],["أسيوط","Assiut"]];
+function ll(i){return X(LOC[i]||["—","—"])}
+var DEL={pickup:{f:0},local:{f:30},inter:{f:60}},A=["pickup","local","inter"];
+var CONDS={"جديد":["جديد","New"],"مستعمل – كويس":["مستعمل – كويس","Used – good"],"مستعمل":["مستعمل","Used"]};
+var PACKS=[[20,1],[40,2],[80,4],[120,6]];
+var S={step:"market",lang:"ar",role:null,name:"",credits:0,verified:false,uid:null,logged:false,cat:"",sub:"",kd:"",cds:{},pmin:"",pmax:"",so:"new",q:"",loc:"",mode:"up",next:null,imgs:[],pack:40,items:[
+{t:["كتاب Gray’s Anatomy for Students – الطبعة الرابعة","Gray’s Anatomy for Students, 4th ed."],p:250,c:"books",s:"univ",u:1,k:"student",cd:"مستعمل – كويس",d:A,ds:["نسخة نضيفة، فيها تحديد خفيف في الفصول الأولى.","Clean copy, light highlighting in the first chapters."]},
+{t:["كتب الصف الثالث الثانوي – علمي علوم","3rd secondary science books"],p:350,c:"books",s:"school",u:0,k:"student",cd:"مستعمل – كويس",d:A,ds:["كتب المدرسة الخمسة + كتاب خارجي، حالتها ممتازة.","Five school books plus one external, in great shape."]},
+{t:["مذكرات رياضيات تالتة إعدادي","Grade 9 math notes"],p:60,c:"books",s:"notes",u:3,k:"student",cd:"مستعمل",d:["pickup","inter"],ds:["الترم كامل ومتجلّد.","Full term, bound."]},
+{t:["كشاكيل سلك – 5 قطع (A4)","Spiral notebooks, pack of 5 (A4)"],p:75,c:"stat",s:"nb",u:0,k:"library",cd:"جديد",d:A,ds:["80 ورقة لكل كشكول، مسطّر.","80 sheets each, ruled."]},
+{t:["علبة ألوان خشب 48 لون + ألوان مائية","48 colored pencils + watercolors"],p:130,c:"stat",s:"art",u:2,k:"student",cd:"جديد",d:A,ds:["اتشترت ومتفتحتش، هدية زيادة.","Never opened, a spare gift."]},
+{t:["طقم أدوات هندسية كامل + مسطرة T","Full geometry set + T-square"],p:110,c:"stat",s:"geo",u:0,k:"library",cd:"جديد",d:A,ds:["للمرحلة الإعدادية والثانوية.","For prep and secondary levels."]},
+{t:["آلة حاسبة Casio fx-991EX","Casio fx-991EX scientific calculator"],p:300,c:"dev",s:"calc",u:0,k:"student",cd:"مستعمل – كويس",d:["pickup","local"],ds:["شغالة تمام ومعاها الغطا.","Works perfectly, cover included."]},
+{t:["آلة حاسبة Casio fx-82","Casio fx-82 calculator"],p:280,c:"dev",s:"calc",u:3,k:"library",cd:"جديد",d:A,ds:["علبة مقفولة بكارت الضمان.","Sealed box with warranty card."]},
+{t:["Arduino Uno R3 أصلي + كابل","Original Arduino Uno R3 + cable"],p:350,c:"elec",s:"ard",u:1,k:"student",cd:"مستعمل – كويس",d:A,ds:["شغالة 100%، استخدمتها في مشروع تخرج واحد.","Works 100%, used in one graduation project."]},
+{t:["كيت أردوينو للمبتدئين (حساسات + LED + بريد بورد)","Arduino starter kit (sensors, LEDs, breadboard)"],p:480,c:"elec",s:"kit",u:0,k:"library",cd:"جديد",d:A,ds:["أكتر من 30 قطعة مع شرح بالعربي.","30+ parts with an Arabic guide."]},
+{t:["مكواة لحام + قصدير + ستاند","Soldering iron + solder + stand"],p:160,c:"elec",s:"tool",u:4,k:"student",cd:"مستعمل – كويس",d:["pickup","local"],ds:["بتسخن بسرعة، مناسبة للمشاريع الصغيرة.","Heats fast, great for small projects."]},
+{t:["ESP32 Dev Board – 3 قطع","ESP32 Dev Board – set of 3"],p:420,c:"elec",s:"esp",u:1,k:"library",cd:"جديد",d:A,ds:["واي فاي وبلوتوث، جاهزة للبرمجة.","WiFi + Bluetooth, ready to program."]},
+{t:["معطف معمل – مقاس L","Lab coat, size L"],p:120,c:"lab",s:"coat",u:2,k:"student",cd:"مستعمل",d:A,ds:["مغسول وبدون بقع. مناسب من 175 لـ 185 سم.","Washed, no stains. Fits 175–185 cm."]},
+{t:["شنطة مدرسة مقاس كبير","Large school backpack"],p:180,c:"bag",s:"back",u:0,k:"student",cd:"مستعمل – كويس",d:A,ds:["كذا جيب وسوستة جديدة.","Several pockets, new zipper."]},
+{t:["شنطة لابتوب 15.6 بوصة","Laptop backpack 15.6 inch"],p:200,c:"bag",s:"lapb",u:1,k:"student",cd:"مستعمل – كويس",d:A,ds:["مقاومة للمية وفيها جيب مبطّن.","Water resistant with a padded pocket."]},
+{t:["ميزان حرارة رقمي","Digital thermometer"],p:45,c:"other",s:"",o:"أجهزة منزلية صغيرة",u:2,k:"student",cd:"جديد",d:["pickup","local"],ds:["بطارية جديدة.","New battery."]}]};
+
+var $=function(i){return document.getElementById(i)};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function toast(m){var e=$("t");e.textContent=m;e.className="on";clearTimeout(toast.h);toast.h=setTimeout(function(){e.className=""},2600)}
+var CFG=window.WASLA_CONFIG||{},SB=null,DEMO=true;
+try{if(CFG.url&&CFG.key&&window.supabase){SB=window.supabase.createClient(CFG.url,CFG.key);DEMO=false;S.items=[]}}catch(e){}
+function logged(){return DEMO?S.logged:!!S.uid}
+function isLib(){return S.role==="sell-library"}
+function lopts(sel){return LOC.map(function(u,i){return'<option value="'+i+'"'+(sel===i?" selected":"")+'>'+X(u)+'</option>'}).join("")}
+function msg(e){var m=(e&&e.message)||"";return /already registered/i.test(m)?T("eDup"):/Invalid login/i.test(m)?T("eBad"):/not confirmed/i.test(m)?T("eConf"):/not verified/i.test(m)?T("eRev"):/no credits/i.test(m)?T("eCr"):/duplicate/i.test(m)?T("eReq"):/own listing/i.test(m)?T("eOwn"):T("eGen")}
+function shrink(f,max){return new Promise(function(ok,no){var r=new FileReader();r.onload=function(){var i=new Image();i.onload=function(){var k=Math.min(1,max/Math.max(i.width,i.height)),c=document.createElement("canvas");c.width=Math.round(i.width*k);c.height=Math.round(i.height*k);c.getContext("2d").drawImage(i,0,0,c.width,c.height);c.toBlob(function(x){x?ok(x):no()},"image/jpeg",.82)};i.onerror=no;i.src=r.result};r.onerror=no;r.readAsDataURL(f)})}
+
+/* ---------- data layer (Supabase) ---------- */
+async function loadMe(){if(DEMO)return false;var r=await SB.auth.getSession(),s=r.data.session;if(!s){S.uid=null;return false}
+ var p=await SB.from("profiles").select("*").eq("id",s.user.id).single();if(p.error||!p.data)return false;
+ S.uid=s.user.id;S.role=p.data.role;S.name=p.data.name;S.credits=p.data.credits;S.verified=p.data.verified;return true}
+async function loadItems(){if(DEMO)return;var r=await SB.from("listings").select("*").eq("status","active").order("created_at",{ascending:false});if(r.error)throw r.error;
+ S.items=r.data.map(function(x){return{id:x.id,t:x.title,p:x.price,u:x.university,k:x.kind,c:(x.category||"").split("|")[0],s:(x.category||"").split("|")[1]||"",o:(x.category||"").split("|")[2]||"",cd:x.condition,d:x.delivery,ds:x.description,img:(x.images||[])[0]||null}})}
+async function dbSignUp(o){var path=null;if(o.idb){path=crypto.randomUUID()+".jpg";var up=await SB.storage.from("ids").upload(path,o.idb,{contentType:"image/jpeg"});if(up.error)throw up.error}
+ var r=await SB.auth.signUp({email:o.email,password:o.password,options:{data:{role:o.role,name:o.name,u:o.u,phone:o.phone,ln:o.ln,id_path:path}}});if(r.error)throw r.error;return{session:!!r.data.session}}
+
+/* ---------- shell ---------- */
+function go(s){S.step=s;render();window.scrollTo(0,0)}
+function plusGo(){if(!logged()){S.next="sell";S.mode="up";return go("auth")}
+ if(isLib()&&!S.verified)return go("pending");go(S.credits>0?"sell":"credits")}
+function afterAuth(){var n=S.next;S.next=null;if(isLib()&&!S.verified)return go("pending");if(n==="sell")return plusGo();go(n||"market")}
+async function signOut(){if(!DEMO)await SB.auth.signOut();S.role=null;S.credits=0;S.uid=null;S.logged=false;S.name="";go("market")}
+function stat(){var e=S.lang==="en";document.documentElement.lang=e?"en":"ar";document.documentElement.dir=e?"ltr":"rtl";document.title=T("title");
+ $("bt").innerHTML=T("brand")+"<small>"+T("sub")+"</small>";$("ft").textContent="© 2026 "+T("foot");$("home").setAttribute("aria-label",T("brand"));
+ $("lg").textContent=e?"عربي":"English";$("lg").setAttribute("aria-label",e?"التبديل إلى العربية":"Switch to English")}
+function nav(){var n=$("nv");
+ n.innerHTML='<button class="b sm dk" id="hs" type="button">＋ '+T("sellNow")+'</button><button class="b sm o dk" id="ha" type="button">✨ '+T("ask")+'</button><button class="b sm o dk" id="hc" type="button">👤 '+T("acc")+'</button>'+(logged()?'<button class="b sm o" id="out" type="button">'+T("logout")+'</button>':(S.step==="auth"?"":'<button class="b sm g" id="inb" type="button">'+T("login")+'</button>'));
+ $("hs").onclick=plusGo;$("ha").onclick=function(){if(S.step!=="market")go("market");openChat("")};$("hc").onclick=function(){if(!logged()){S.next="account";S.mode="in";return go("auth")}go("account")};
+ document.body.classList.toggle("nn",["market","account"].indexOf(S.step)<0);$("bn").style.display=["market","account"].indexOf(S.step)<0?"none":"";
+ if($("out"))$("out").onclick=signOut;if($("inb"))$("inb").onclick=function(){S.mode="in";go("auth")};
+ var st=S.step,tabs=[["market","🏠",T("home")],["srch","🔍",T("search")],["plus","+",""],["ai","✨",T("ask")],["account","👤",T("acc")]];
+ $("bn").innerHTML=tabs.map(function(x){if(x[0]==="plus")return'<button class="plus" data-n="plus" type="button" aria-label="'+T("sellNow")+'">+</button>';
+  return'<button data-n="'+x[0]+'" type="button" class="'+(st===x[0]||(x[0]==="account"&&(st==="credits"))?"on":"")+'"><span>'+x[1]+'</span>'+x[2]+'</button>'}).join("");
+ $("bn").querySelectorAll("button").forEach(function(b){b.onclick=function(){var k=b.dataset.n;
+  if(k==="plus")return plusGo();
+  if(k==="market")return go("market");
+  if(k==="srch"){go("market");var q=$("q");if(q)q.focus();return}
+  if(k==="ai"){if(S.step!=="market")go("market");return openChat("")}
+  if(k==="account"){if(!logged()){S.next="account";S.mode="in";return go("auth")}go("account")}}})}
+function render(){stat();nav();({market:marketV,auth:authV,pending:pendingV,confirm:confirmV,credits:creditsV,sell:sellV,account:accountV})[S.step]($("v"))}
+
+/* ---------- market ---------- */
+function marketV(v){
+ v.innerHTML='<section class="top"><div class="sr"><input id="q" type="search" placeholder="'+T("ph")+'" aria-label="'+T("search")+'" value="'+esc(S.q)+'"><button class="b o fbtn" id="fb" type="button">⚙ '+T("filt")+'</button></div><div class="cats" id="cats"></div></section>'+
+ '<div class="lay"><aside class="sd" id="sd" aria-label="'+T("filt")+'"><div class="sh"><h3>'+T("filt")+'</h3><button class="b sm" id="fx" type="button">'+T("apply")+'</button></div><div id="sb"></div></aside><section><div class="mh"><div><h2 id="ttl" style="margin:0"></h2><span class="mu" id="cn"></span></div><select id="so" aria-label="'+T("sortL")+'">'+[["new",T("s1")],["lo",T("s2")],["hi",T("s3")]].map(function(o){return'<option value="'+o[0]+'"'+(S.so===o[0]?" selected":"")+'>'+o[1]+'</option>'}).join("")+'</select></div><div class="act" id="act"></div><div id="g"></div></section></div>';
+ function ok(i,skipCat){var q=S.q.trim().toLowerCase(),hay=(XA(i.t)+" "+XA(i.ds)+" "+catPath(i)).toLowerCase();
+  return(skipCat||((!S.cat||i.c===S.cat)&&(!S.sub||i.s===S.sub)))&&(S.loc===""||i.u===+S.loc)&&(!S.kd||i.k===S.kd)&&(!q||hay.indexOf(q)>-1)&&
+   (S.pmin===""||i.p>=+S.pmin)&&(S.pmax===""||i.p<=+S.pmax)&&(!Object.keys(S.cds).some(function(k){return S.cds[k]})||S.cds[i.cd])}
+ function cats(){var b=$("cats");b.innerHTML="";[["", "✨",T("all")]].concat(CATS.map(function(c){return[c[0],c[1],cl(c[0])]})).forEach(function(c){var e=document.createElement("button");e.type="button";e.className="cat";e.setAttribute("aria-pressed",String(S.cat===c[0]));e.innerHTML='<span class="ci">'+c[1]+'</span>'+c[2];e.onclick=function(){S.cat=c[0];S.sub="";all()};b.appendChild(e)})}
+ function side(){var h="",pool=S.items.filter(function(i){return ok(i,true)}),n=function(f){return pool.filter(f).length};
+  h+='<div class="sg"><h3>'+T("cats")+'</h3>';
+  if(!S.cat){h+='<button class="sl on" data-c="" type="button">'+T("allCats")+'<small>'+pool.length+'</small></button>'+CATS.map(function(c){return'<button class="sl" data-c="'+c[0]+'" type="button"><span>'+c[1]+' '+cl(c[0])+'</span><small>'+n(function(i){return i.c===c[0]})+'</small></button>'}).join("")}
+  else{var m=CM[S.cat];h+='<button class="sl back" data-c="" type="button">'+T("backCats")+'</button><button class="sl'+(S.sub?"":" on")+'" data-s="" type="button"><span>'+m[1]+' '+cl(S.cat)+'</span><small>'+n(function(i){return i.c===S.cat})+'</small></button>'+
+   m[4].concat(m[4].length?[["other","غير ذلك","Other"]]:[]).map(function(s){return'<button class="sl'+(S.sub===s[0]?" on":"")+'" data-s="'+s[0]+'" type="button" style="padding-inline-start:26px"><span>'+X([s[1],s[2]])+'</span><small>'+n(function(i){return i.c===S.cat&&i.s===s[0]})+'</small></button>'}).join("")}
+  h+='</div><div class="sg"><h3>'+T("priceF")+'</h3><div class="pp"><input id="pa" type="number" min="0" placeholder="'+T("from")+'" value="'+esc(S.pmin)+'" aria-label="'+T("from")+'"><input id="pb" type="number" min="0" placeholder="'+T("to")+'" value="'+esc(S.pmax)+'" aria-label="'+T("to")+'"></div></div>'+
+   '<div class="sg"><h3>'+T("condF")+'</h3>'+Object.keys(CONDS).map(function(k,x){return'<label class="ck"><input type="checkbox" data-cd="'+k+'"'+(S.cds[k]?" checked":"")+'>'+X(CONDS[k])+'</label>'}).join("")+'</div>'+
+   '<div class="sg"><h3>'+T("sellerF")+'</h3>'+[["",T("anyS")],["student",T("indiv")],["library",T("libs")]].map(function(x){return'<label class="ck"><input type="radio" name="kd" value="'+x[0]+'"'+(S.kd===x[0]?" checked":"")+'>'+x[1]+'</label>'}).join("")+'</div>'+
+   '<div class="sg"><h3>'+T("locF")+'</h3><select id="un" aria-label="'+T("gov")+'"><option value="">'+T("allLoc")+'</option>'+lopts(S.loc===""?-1:+S.loc)+'</select></div><button class="b o sm" id="rs" type="button" style="width:100%;margin-top:8px">'+T("reset")+'</button>';
+  var sb=$("sb");sb.innerHTML=h;
+  sb.querySelectorAll("[data-c]").forEach(function(b){b.onclick=function(){S.cat=b.dataset.c;S.sub="";all()}});
+  sb.querySelectorAll("[data-s]").forEach(function(b){b.onclick=function(){S.sub=b.dataset.s;all()}});
+  $("pa").onchange=function(){S.pmin=this.value;all()};$("pb").onchange=function(){S.pmax=this.value;all()};
+  sb.querySelectorAll("[data-cd]").forEach(function(b){b.onchange=function(){S.cds[b.dataset.cd]=b.checked;all()}});
+  sb.querySelectorAll("[name=kd]").forEach(function(b){b.onchange=function(){S.kd=b.value;all()}});
+  $("un").onchange=function(){S.loc=this.value;all()};
+  $("rs").onclick=function(){S.cat="";S.sub="";S.kd="";S.cds={};S.pmin="";S.pmax="";S.loc="";S.q="";$("q").value="";all()}}
+ function acts(){var a=[];if(S.sub)a.push([T("subC")+": "+sl(S.cat,S.sub),function(){S.sub=""}]);if(S.kd)a.push([S.kd==="library"?T("libs"):T("indiv"),function(){S.kd=""}]);if(S.loc!=="")a.push(["📍 "+ll(+S.loc),function(){S.loc=""}]);
+  Object.keys(S.cds).forEach(function(k){if(S.cds[k])a.push([X(CONDS[k]),function(){S.cds[k]=false}])});if(S.pmin!==""||S.pmax!=="")a.push([(S.pmin||0)+"–"+(S.pmax||"∞")+T("cur"),function(){S.pmin="";S.pmax=""}]);
+  var e=$("act");e.innerHTML="";a.forEach(function(x){var c=document.createElement("button");c.type="button";c.className="chip";c.textContent=x[0]+" ✕";c.onclick=function(){x[1]();all()};e.appendChild(c)});
+  if(a.length>1){var c=document.createElement("button");c.type="button";c.className="chip";c.textContent=T("clearAll");c.onclick=function(){$("rs").click()};e.appendChild(c)}}
+ function list(){var g=$("g"),r=S.items.filter(function(i){return ok(i)});
+  if(S.so==="lo")r.sort(function(a,b){return a.p-b.p});else if(S.so==="hi")r.sort(function(a,b){return b.p-a.p});
+  $("ttl").textContent=S.cat?(CI[S.cat]+" "+cl(S.cat)+(S.sub?" › "+sl(S.cat,S.sub):"")):T("allCats");$("cn").textContent=r.length+T("cnt");
+  if(!r.length){g.innerHTML='<div class="empty"><div class="ic">🔎</div><p class="mu">'+(S.err&&!S.items.length?T("loadErr"):T("none"))+'</p><button class="b o sm" id="ask" type="button">✨ '+T("ask")+'</button></div>';$("ask").onclick=function(){openChat(S.q.trim())};return}
+  g.innerHTML='<div class="grid" id="gr"></div>';
+  r.forEach(function(i){var c=document.createElement("button");c.type="button";c.className="card";
+   c.innerHTML='<div class="ph">'+(i.img?'<img alt="'+esc(X(i.t))+'" src="'+esc(i.img)+'">':(CI[i.c]||"🛍️"))+(i.k==="library"?'<span class="badge">'+T("lib")+'</span>':'')+'</div><div class="cb"><span class="pr">'+i.p+T("cur")+'</span><b>'+esc(X(i.t))+'</b><span class="cp">'+esc(catPath(i))+'</span><span class="mu">📍 '+ll(i.u)+' · '+X(CONDS[i.cd]||[i.cd,i.cd])+'</span></div>';
+   c.onclick=function(){detail(i)};$("gr").appendChild(c)})}
+ function all(){cats();side();acts();list()}
+ $("q").oninput=function(){S.q=this.value;side();acts();list()};$("so").onchange=function(){S.so=this.value;list()};
+ $("fb").onclick=function(){$("sd").classList.add("open")};$("fx").onclick=function(){$("sd").classList.remove("open");window.scrollTo(0,0)};
+ all()}
+
+function detail(i){var d=$("dlg"),dl=i.d||A;
+ d.innerHTML='<div class="dg"><div class="ph" style="border-radius:12px">'+(i.img?'<img alt="'+esc(X(i.t))+'" src="'+esc(i.img)+'">':(CI[i.c]||"🛍️"))+'</div><div class="pr" style="font-size:1.5rem">'+i.p+T("cur")+'</div><h2 style="margin:0">'+esc(X(i.t))+'</h2><div class="mu">'+esc(catPath(i))+'</div>'+
+ '<div class="facts"><div><span>'+T("condL")+'</span>'+X(CONDS[i.cd]||[i.cd,i.cd])+'</div><div><span>'+T("place")+'</span>📍 '+ll(i.u)+'</div><div><span>'+T("seller")+'</span>'+(i.k==="library"?T("lib"):T("ind"))+'</div></div><p style="margin:0">'+esc(X(i.ds||""))+'</p><b>'+T("howGet")+'</b>'+
+ dl.map(function(k,x){return'<label class="opt"><input type="radio" name="dm" value="'+k+'"'+(x?"":" checked")+'><span><b>'+T(k)+' – '+(DEL[k].f?DEL[k].f+T("cur"):T("free"))+'</b><small>'+T(k+"D")+'</small></span></label>'}).join("")+
+ '<div style="display:flex;justify-content:space-between;font-weight:800;font-size:1.1rem"><span>'+T("total")+'</span><span id="tot"></span></div><div class="acts"><button class="b" id="rq" type="button">'+T("sendReq")+'</button><button class="b o" id="cl" type="button">'+T("close")+'</button></div></div>';
+ function tot(){var k=d.querySelector("[name=dm]:checked").value;$("tot").textContent=(i.p+DEL[k].f)+T("cur")}
+ d.querySelectorAll("[name=dm]").forEach(function(r){r.onchange=tot});tot();
+ $("cl").onclick=function(){d.close()};
+ $("rq").onclick=async function(){if(!logged()){d.close();toast(T("needLogin"));S.mode="in";return go("auth")}
+  if(!DEMO){var r=await SB.rpc("create_request",{p_listing:i.id,p_delivery:d.querySelector("[name=dm]:checked").value});if(r.error)return toast(msg(r.error))}
+  d.close();toast(T("reqSent"))};d.showModal()}
+
+/* ---------- auth ---------- */
+function authV(v){var up=S.mode==="up";
+ v.innerHTML='<div class="panel"><div class="tabs" role="tablist"><button type="button" id="tu" class="'+(up?"on":"")+'">'+T("tUp")+'</button><button type="button" id="ti" class="'+(up?"":"on")+'">'+T("tIn")+'</button></div>'+
+ (up?'<h2 style="margin-top:18px">'+T("upH")+'</h2><p class="hint">'+T("upP")+'</p><form class="f" id="sf" novalidate><label>'+T("name")+'<input name="n" required autocomplete="name"></label><div class="two"><label>'+T("phone")+'<input name="ph" type="tel" required autocomplete="tel"></label><label>'+T("gov")+'<select name="u">'+lopts(0)+'</select></label></div><label>'+T("email")+'<input name="e" type="email" dir="ltr" required autocomplete="email"></label><label>'+T("pass")+'<input name="p" type="password" minlength="6" required autocomplete="new-password"></label>'+
+  '<label class="opt" style="align-items:center"><input type="checkbox" name="lib" id="lb"><span><b>'+T("isLib")+'</b></span></label><div class="f" id="lx" style="display:none;margin:0"><label>'+T("libName")+'<input name="ln"></label><label>'+T("idPhoto")+'<input name="id" type="file" accept="image/*"><span class="hint">'+T("idHint")+'</span></label></div><div class="err" id="er"></div><button class="b" type="submit" id="sb">'+T("mkAcc")+'</button></form>':
+  '<h2 style="margin-top:18px">'+T("inH")+'</h2><form class="f" id="lf" novalidate><label>'+T("email")+'<input name="e" type="email" dir="ltr" required autocomplete="email"></label><label>'+T("pass")+'<input name="p" type="password" required autocomplete="current-password"></label><div class="err" id="er"></div><button class="b" type="submit">'+T("tIn")+'</button></form>')+
+  '<p style="text-align:center;margin:14px 0 0"><button class="b o sm" id="bk" type="button">'+T("back")+'</button></p></div>';
+ $("tu").onclick=function(){S.mode="up";render()};$("ti").onclick=function(){S.mode="in";render()};$("bk").onclick=function(){S.next=null;go("market")};
+ if(up){$("lb").onchange=function(){$("lx").style.display=this.checked?"grid":"none";$("sb").textContent=this.checked?T("submitRev"):T("mkAcc")};
+  $("sf").onsubmit=async function(e){e.preventDefault();var f=e.target,er=$("er"),lib=f.lib.checked;er.textContent="";
+   if(!f.n.value.trim()||!f.ph.value.trim()||f.p.value.length<6){er.textContent=T("fillAll");return}
+   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.e.value.trim())){er.textContent=T("badEmail");return}
+   if(lib&&(!f.ln.value.trim()||!f.id.files.length)){er.textContent=f.id.files.length?T("fillAll"):T("needId");return}
+   S.name=f.n.value.trim();S.role=lib?"sell-library":"sell-student";
+   if(DEMO){S.logged=true;S.verified=!lib;return afterAuth()}
+   var bt=$("sb");bt.disabled=true;
+   try{var idb=lib?await shrink(f.id.files[0],1400):null;
+    var r=await dbSignUp({role:S.role,name:S.name,email:f.e.value.trim(),password:f.p.value,u:+f.u.value,phone:f.ph.value.trim(),ln:lib?f.ln.value.trim():"",idb:idb});
+    if(!r.session){S.pend=f.e.value.trim();return go("confirm")}
+    await loadMe();try{await loadItems()}catch(x){}afterAuth()}
+   catch(x){er.textContent=msg(x);bt.disabled=false}}}
+ else $("lf").onsubmit=async function(e){e.preventDefault();var f=e.target,bt=f.querySelector("[type=submit]");$("er").textContent="";
+  if(DEMO){S.logged=true;S.name=S.name||"Demo";S.role=S.role||"sell-student";S.verified=true;return afterAuth()}
+  bt.disabled=true;
+  try{var r=await SB.auth.signInWithPassword({email:f.e.value.trim(),password:f.p.value});if(r.error)throw r.error;
+   if(!(await loadMe()))throw new Error("x");try{await loadItems()}catch(x){}afterAuth()}catch(x){$("er").textContent=msg(x);bt.disabled=false}}}
+function confirmV(v){v.innerHTML='<div class="panel" style="text-align:center"><div style="font-size:2.6rem">📧</div><h2>'+T("confH")+'</h2><p class="hint" style="margin:8px 0 18px">'+T("confP")+esc(S.pend||"")+T("confP2")+'</p><button class="b" id="gl" type="button">'+T("login")+'</button></div>';$("gl").onclick=function(){S.mode="in";go("auth")}}
+function pendingV(v){v.innerHTML='<div class="panel" style="text-align:center"><div style="font-size:2.6rem">🔎</div><h2>'+T("pendH")+'</h2><p class="hint" style="margin:8px 0 18px">'+T("pendP")+'</p><div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><button class="b" id="ap" type="button">'+(DEMO?T("demoOk"):T("refresh"))+'</button><button class="b o" id="br" type="button">'+T("browse")+'</button></div></div>';
+ $("br").onclick=function(){go("market")};
+ $("ap").onclick=async function(){if(DEMO){S.verified=true;toast(T("verified"));return plusGo()}
+  try{await loadMe()}catch(e){}if(S.verified){toast(T("verified"));plusGo()}else toast(T("stillRev"))}}
+
+/* ---------- credits & sell ---------- */
+function creditsV(v){var cur=PACKS.filter(function(p){return p[0]===S.pack})[0],ms=DEMO?[T("voda"),T("insta"),T("card")]:[T("voda"),T("insta")];
+ v.innerHTML='<div class="panel wide"><h2>'+T("crH")+'</h2><p class="hint">'+T("crP")+'</p><div class="eq"><div><b>20'+T("cur")+'</b>'+T("l1")+'</div><div><b>40'+T("cur")+'</b>'+T("l2")+'</div><div><b>80'+T("cur")+'</b>'+T("l4")+'</div></div>'+
+ '<h3>'+T("pack")+'</h3><div class="packs">'+PACKS.map(function(p){return'<label class="opt"><input type="radio" name="pk" value="'+p[0]+'"'+(p[0]===S.pack?" checked":"")+'><span><b>'+p[0]+T("cur")+'</b><small>'+p[1]+T("ls")+'</small></span></label>'}).join("")+'</div>'+
+ '<h3>'+T("payM")+'</h3><div class="packs">'+ms.map(function(m,i){return'<label class="opt"><input type="radio" name="pm" value="'+i+'"'+(i?"":" checked")+'><span><b>'+m+'</b></span></label>'}).join("")+'</div>'+
+ (DEMO?"":'<div class="f"><p class="hint" id="pi"></p><label>'+T("refNo")+'<input id="rf" dir="ltr"></label></div>')+
+ '<p><button class="b" id="pay" type="button">'+T("pay")+cur[0]+T("cur")+'</button></p></div>';
+ function ins(){if(DEMO)return;var m=v.querySelector("[name=pm]:checked").value==="0";$("pi").textContent=T("refMsg1")+S.pack+T("cur")+T("refMsg2")+(m?T("voda"):T("insta"))+": "+(m?CFG.vodafone:CFG.instapay||"")+T("refMsg3")}
+ v.querySelectorAll("[name=pk]").forEach(function(r){r.onchange=function(){S.pack=+r.value;$("pay").textContent=T("pay")+S.pack+T("cur");ins()}});
+ v.querySelectorAll("[name=pm]").forEach(function(r){r.onchange=ins});ins();
+ $("pay").onclick=async function(){if(DEMO){S.credits+=PACKS.filter(function(p){return p[0]===S.pack})[0][1];toast(T("added"));return go("sell")}
+  var rf=$("rf").value.trim(),m=v.querySelector("[name=pm]:checked").value==="0"?"vodafone":"instapay";
+  if(rf.length<4){toast(T("refNeed"));return}
+  $("pay").disabled=true;
+  var r=await SB.from("payments").insert({user_id:S.uid,amount:S.pack,method:m,reference:rf});
+  if(r.error){toast(msg(r.error));$("pay").disabled=false;return}
+  toast(T("topSent"));go("account")}}
+function sellV(v){S.imgs=[];S.files=[];
+ v.innerHTML='<div class="sw"><h2>'+T("sellH")+'</h2><p class="hint">'+T("sellP")+S.credits+'.</p><form id="pf">'+
+ '<div class="sec"><h3><i>1</i>'+T("sec1")+'</h3><div class="ups">'+[0,1,2].map(function(n){return'<label class="up" id="u'+n+'">＋ '+T("addPh")+'<input type="file" accept="image/*" data-n="'+n+'"></label>'}).join("")+'</div><span class="hint">'+T("photosH")+'</span></div>'+
+ '<div class="sec"><h3><i>2</i>'+T("sec2")+'</h3><div class="two"><label class="lb">'+T("mainC")+'<select name="c" id="mc">'+CATS.map(function(c){return'<option value="'+c[0]+'">'+c[1]+' '+cl(c[0])+'</option>'}).join("")+'</select></label><label class="lb" id="sw">'+T("subC")+'<select name="s" id="ms2"></select></label></div><label class="lb" id="ow" style="display:none;margin-top:12px">'+T("specify")+'<input name="o" maxlength="40" placeholder="'+T("specifyPh")+'"></label></div>'+
+ '<div class="sec"><h3><i>3</i>'+T("sec3")+'</h3><div class="f" style="margin:0"><label>'+T("ttl")+'<input name="t" required maxlength="70" placeholder="'+T("ttlPh")+'"></label><label>'+T("desc")+'<textarea name="ds" rows="4"></textarea></label></div></div>'+
+ '<div class="sec"><h3><i>4</i>'+T("sec4")+'</h3><div class="two"><label class="lb">'+T("price")+'<input name="p" type="number" min="1" required></label><label class="lb">'+T("gov")+'<select name="u">'+lopts(0)+'</select></label></div><div class="lb" style="margin-top:12px">'+T("cond")+'<div class="seg">'+Object.keys(CONDS).map(function(c,i){return'<label><input type="radio" name="cd" value="'+c+'"'+(i===1?" checked":"")+'>'+X(CONDS[c])+'</label>'}).join("")+'</div></div></div>'+
+ '<div class="sec"><h3><i>5</i>'+T("sec5")+'</h3><div class="f" style="margin:0">'+Object.keys(DEL).map(function(k){return'<label class="opt"><input type="checkbox" name="d" value="'+k+'" checked><span><b>'+T(k)+'</b><small>'+(DEL[k].f?T("buyerPays")+DEL[k].f+T("cur")+". ":"")+T(k+"D")+'</small></span></label>'}).join("")+'</div></div>'+
+ '<div class="err" id="er"></div><button class="b" type="submit" style="width:100%;padding:14px">'+T("pubBtn")+'</button></form></div>';
+ function subs(){var m=CM[$("mc").value],sel=$("ms2");sel.innerHTML=m[4].concat(m[4].length?[["other","غير ذلك","Other"]]:[]).map(function(s){return'<option value="'+s[0]+'">'+X([s[1],s[2]])+'</option>'}).join("");$("sw").style.display=m[4].length?"grid":"none";own()}
+ function own(){var c=$("mc").value,s=$("ms2").value;$("ow").style.display=(c==="other"||s==="other")?"grid":"none"}
+ $("mc").onchange=subs;$("ms2").onchange=own;subs();
+ v.querySelectorAll(".up input").forEach(function(inp){inp.onchange=function(){var f=inp.files[0],n=+inp.dataset.n;if(!f)return;S.files[n]=f;var r=new FileReader();r.onload=function(){S.imgs[n]=r.result;var o=inp.parentNode.querySelector("img");if(o)o.remove();var im=new Image();im.src=r.result;im.alt=T("picked");inp.parentNode.appendChild(im)};r.readAsDataURL(f)}});
+ $("pf").onsubmit=async function(e){e.preventDefault();var f=e.target,d=[].slice.call(f.querySelectorAll("[name=d]:checked")).map(function(x){return x.value});
+  var c=f.c.value,s=CM[c][4].length?f.s.value:"",o=(c==="other"||s==="other")?f.o.value.trim():"";
+  if(!d.length){$("er").textContent=T("oneDel");return}
+  if((c==="other"||s==="other")&&!o){$("er").textContent=T("needSpec");return}
+  if(S.credits<1)return go("credits");
+  var cd=f.querySelector("[name=cd]:checked").value,imgs=S.imgs.filter(Boolean);
+  if(DEMO){S.credits--;S.items.unshift({t:f.t.value,p:+f.p.value,c:c,s:s,o:o,u:+f.u.value,k:isLib()?"library":"student",cd:cd,d:d,ds:f.ds.value,img:imgs[0]||null});toast(T("pubd"));S.cat="";S.sub="";return go("market")}
+  var bt=f.querySelector("[type=submit]");bt.disabled=true;
+  try{var urls=[];for(var x of (S.files||[]).filter(Boolean)){var bl=await shrink(x,1100),pa=S.uid+"/"+crypto.randomUUID()+".jpg",up=await SB.storage.from("listing-images").upload(pa,bl,{contentType:"image/jpeg"});if(up.error)throw up.error;urls.push(SB.storage.from("listing-images").getPublicUrl(pa).data.publicUrl)}
+   var r=await SB.rpc("create_listing",{p_title:f.t.value.trim(),p_price:+f.p.value,p_category:[c,s,o].join("|"),p_university:+f.u.value,p_condition:cd,p_description:f.ds.value.trim(),p_delivery:d,p_images:urls});
+   if(r.error)throw r.error;await loadMe();try{await loadItems()}catch(z){}toast(T("pubd"));S.cat="";S.sub="";go("market")}catch(x){$("er").textContent=msg(x);bt.disabled=false}}}
+
+/* ---------- account ---------- */
+async function accountV(v){
+ if(DEMO){v.innerHTML='<div class="panel"><h2>'+T("acc")+'</h2><p><b>'+esc(S.name)+'</b></p><div class="eq"><div><b>'+S.credits+'</b>'+T("creditsLeft")+'</div></div><button class="b g sm" id="cr" type="button">'+T("addCr")+'</button></div>';$("cr").onclick=function(){go("credits")};return}
+ v.innerHTML='<div class="panel wide"><h2>'+T("acc")+'</h2><p class="mu" id="ac">'+T("loading")+'</p></div>';
+ var u=S.uid,L,R,P;
+ try{await loadMe();var q=await Promise.all([SB.from("listings").select("*").eq("seller_id",u).order("created_at",{ascending:false}),SB.from("requests").select("*,listings(title)").order("created_at",{ascending:false}),SB.from("payments").select("*").order("created_at",{ascending:false}).limit(5)]);
+  if(q[0].error||q[1].error||q[2].error)throw 1;L=q[0].data;R=q[1].data;P=q[2].data}catch(e){$("ac").textContent=T("accLoad");return}
+ var ST={pending:T("pending"),accepted:T("accepted"),declined:T("declined"),approved:T("approved"),rejected:T("declined")};
+ function dn(k){return DEL[k]?T(k):k}
+ function row(a,b,c){return'<div class="opt" style="cursor:default;justify-content:space-between;flex-wrap:wrap;gap:8px"><span><b>'+a+'</b><small>'+b+'</small></span><span>'+(c||"")+'</span></div>'}
+ var inc=R.filter(function(x){return x.seller_id===u}),out=R.filter(function(x){return x.buyer_id===u});
+ var h='<div class="eq"><div><b>'+S.credits+'</b>'+T("creditsLeft")+'</div></div><button class="b sm g" id="cr" type="button">'+T("addCr")+'</button>';
+ if(P.length)h+='<h3 style="margin-top:22px">'+T("lastTop")+'</h3><div class="f">'+P.map(function(p){return row(p.amount+T("cur"),ST[p.status])}).join("")+'</div>';
+ h+='<h3 style="margin-top:22px">'+T("myL")+'</h3><div class="f">'+(L.length?L.map(function(l){return row(esc(l.title),l.price+T("cur"),'<button class="b o sm" type="button" data-del="'+l.id+'">'+T("del")+'</button>')}).join(""):'<p class="mu">'+T("noPost")+'</p>')+'</div>'+
+  '<h3 style="margin-top:22px">'+T("recv")+'</h3><div class="f">'+(inc.length?inc.map(function(x){return row(esc((x.listings||{}).title||"")+" – "+esc(x.buyer_name||""),esc(x.buyer_phone||"")+" · "+dn(x.delivery)+" · "+x.total+T("cur"),x.status==="pending"?'<button class="b sm" type="button" data-ok="'+x.id+'">'+T("yes")+'</button> <button class="b o sm" type="button" data-no="'+x.id+'">'+T("no")+'</button>':ST[x.status])}).join(""):'<p class="mu">'+T("noReq")+'</p>')+'</div>';
+ h+='<h3 style="margin-top:22px">'+T("myR")+'</h3><div class="f">'+(out.length?out.map(function(x){return row(esc((x.listings||{}).title||""),dn(x.delivery)+" · "+x.total+T("cur"),ST[x.status]+(x.status==="accepted"?" · "+esc(x.seller_name||"")+" "+esc(x.seller_phone||""):""))}).join(""):'<p class="mu">'+T("noReq")+'</p>')+'</div>';
+ $("ac").outerHTML=h;
+ v.querySelectorAll("[data-del]").forEach(function(b){b.onclick=async function(){var r=await SB.from("listings").delete().eq("id",b.dataset.del);if(r.error)return toast(msg(r.error));toast(T("deleted"));accountV(v)}});
+ [["ok","accepted"],["no","declined"]].forEach(function(a){v.querySelectorAll("[data-"+a[0]+"]").forEach(function(b){b.onclick=async function(){var r=await SB.rpc("respond_request",{p_id:b.dataset[a[0]],p_status:a[1]});if(r.error)return toast(msg(r.error));toast(T("updated"));accountV(v)}})});
+ if($("cr"))$("cr").onclick=function(){go("credits")}}
+
+/* ---------- assistant ---------- */
+function addMsg(r,x){var m=document.createElement("div");m.className="m "+r;m.textContent=x;$("ms").appendChild(m);m.scrollIntoView({block:"end"});return m}
+function reply(q){var w=q.toLowerCase().split(/\s+/).filter(function(x){return x.length>2});
+ var r=S.items.filter(function(i){var tx=(XA(i.t)+" "+i.c+" "+XA(CL[i.c])).toLowerCase();return w.some(function(x){return tx.indexOf(x)>-1})}).slice(0,3);
+ if(!r.length)return T("aNo");
+ var c=r[0].c,np=NEWP[c];
+ return T("aFound")+r.map(function(i){return X(i.t)+" ("+i.p+T("cur")+", "+X(CONDS[i.cd]||[i.cd,i.cd])+")"}).join("، ")+(np?(S.lang==="en"?". New "+cl(c)+" cost about ":". وسعر "+cl(c)+" جديدة في السوق تقريباً ")+np+T("aNew3"):".")}
+function openChat(q){var d=$("chat");
+ if(!d.dataset.b){d.dataset.b=1;d.innerHTML='<div class="dg"><div style="display:flex;justify-content:space-between;align-items:center"><h2>'+T("aH")+'</h2><button class="b o sm" id="cx" type="button">'+T("close")+'</button></div><p class="hint" style="margin:0">'+T("aP")+'</p><div class="msgs" id="ms" aria-live="polite"></div><form id="cf" style="display:flex;gap:8px"><input id="ci" placeholder="'+T("aPh")+'" required><button class="b" type="submit">'+T("aSend")+'</button></form></div>';
+  $("cx").onclick=function(){d.close()};$("cf").onsubmit=function(e){e.preventDefault();var x=$("ci").value.trim();if(!x)return;$("ci").value="";addMsg("u",x);addMsg("a",reply(x))};
+  addMsg("a",T("aHi"))}
+ d.showModal();if(q){addMsg("u",q);addMsg("a",reply(q))}else $("ci").focus()}
+
+/* ---------- boot ---------- */
+$("home").onclick=function(){go("market")};
+try{S.lang=localStorage.getItem("wl")==="en"?"en":"ar"}catch(e){}
+$("lg").onclick=function(){S.lang=S.lang==="en"?"ar":"en";try{localStorage.setItem("wl",S.lang)}catch(e){}var c=$("chat");c.close();c.dataset.b="";$("dlg").close();render()};
+render();
+if(!DEMO)(async function(){try{await loadMe()}catch(e){}try{await loadItems();S.err=0}catch(e){S.err=1}render()})();
+</script>
+</body>
+</html>
